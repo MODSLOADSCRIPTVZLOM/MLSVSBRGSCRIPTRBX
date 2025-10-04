@@ -1,0 +1,34 @@
+local function NetworkFunc(Name)
+    for i,v in pairs(game:GetService("ReplicatedStorage")._NETWORK:GetChildren()) do
+        if v:IsA("RemoteEvent") then
+            v:FireServer(Name)
+        end
+    end
+end
+
+local RobuxGloves = {"OVERKILL", "CUSTOM", "Spectator", "Titan", "Ultra Instinct", "Acrobat"}
+for i,v in pairs(game:GetService("Workspace").Lobby:GetChildren()) do
+pcall(function()
+if v.CFrame.Z < -18 and not table.find(RobuxGloves, v.Name) then
+NetworkFunc(v.Name)
+end
+end)
+end
+NetworkFunc("potato")local function NetworkFunc(Name)
+    for i,v in pairs(game:GetService("ReplicatedStorage")._NETWORK:GetChildren()) do
+        if v:IsA("RemoteEvent") then
+            v:FireServer(Name)
+        end
+    end
+end
+
+local RobuxGloves = {"OVERKILL", "CUSTOM", "Spectator", "Titan", "Ultra Instinct", "Acrobat"}
+for i,v in pairs(game:GetService("Workspace").Lobby:GetChildren()) do
+pcall(function()
+if v.CFrame.Z < -18 and not table.find(RobuxGloves, v.Name) then
+NetworkFunc(v.Name)
+end
+end)
+end
+NetworkFunc("potato")
+--MLSV
